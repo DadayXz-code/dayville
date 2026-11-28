@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <script src="https://sad.adsgram.ai/js/sad.min.js"></script>
     <style>
       :root {
         --bg: #f3efe3;
@@ -618,10 +619,10 @@
         <div class="grid c3">
           <div class="card">
             <h3>Iklan Standar</h3>
-            <p>Iklan pendek dengan jeda paling singkat. Andalan buat mengumpulkan DAY pelan tapi pasti, berkali-kali.</p>
+            <p>Iklan asli dari Adsgram — isinya promosi situs dan aplikasi lain. Tonton sampai selesai supaya hadiahnya masuk. Jeda paling singkat, andalan buat mengumpulkan DAY pelan tapi pasti, berkali-kali.</p>
             <div class="row">
               <span class="tag gold">Hadiah <span id="adStdReward">40</span> DAY</span>
-              <span class="tag grey">Tonton ±5 detik</span>
+              <span class="tag green">Iklan asli Adsgram</span>
               <span class="tag grey">Jeda 30 detik</span>
             </div>
             <span class="tag grey" id="adStdStatus">Siap ditonton</span>
@@ -631,10 +632,10 @@
           </div>
           <div class="card">
             <h3>Iklan Premium</h3>
-            <p>Iklan lebih panjang, hadiahnya 3 kali Iklan Standar. Paling menguntungkan kalau pengganda kombo sudah naik.</p>
+            <p>Iklan asli dari Adsgram juga, hadiahnya 3 kali Iklan Standar. Tonton sampai selesai — paling menguntungkan kalau pengganda kombo sudah naik.</p>
             <div class="row">
               <span class="tag gold">Hadiah <span id="adPremReward">120</span> DAY</span>
-              <span class="tag grey">Tonton ±10 detik</span>
+              <span class="tag green">Iklan asli Adsgram</span>
               <span class="tag grey">Jeda 2 menit</span>
             </div>
             <span class="tag grey" id="adPremStatus">Siap ditonton</span>
@@ -644,9 +645,10 @@
           </div>
           <div class="card">
             <h3>Iklan Energi</h3>
-            <p>Hadiahnya energi, bukan DAY — buat mengisi tenaga menangkap koin di Hujan Koin dan mengambil Drop Terbatas. Tetap dihitung ke kombo iklan.</p>
+            <p>Hadiahnya energi, bukan DAY — buat mengisi tenaga menangkap koin di Hujan Koin dan mengambil Drop Terbatas. Tetap dihitung ke kombo iklan. Iklan yang satu ini masih contoh tampilan (simulasi), belum dari Adsgram.</p>
             <div class="row">
               <span class="tag gold">Hadiah +50 Energi</span>
+              <span class="tag grey">Contoh tampilan</span>
               <span class="tag grey">Tonton ±5 detik</span>
               <span class="tag grey">Jeda 60 detik</span>
             </div>
@@ -656,7 +658,7 @@
             </div>
           </div>
         </div>
-        <p style="color:var(--ink-soft);font-weight:600;font-size:.9rem;margin-top:.7rem">Iklannya masih contoh tampilan — belum ada jaringan iklan asli yang terhubung. Di versi asli, tiap tayangan menghasilkan pemasukan untuk pemilik (di sini dicatat sebagai simulasi 0,01–0,03 USD per tayang di Dashboard Pemilik), dan pemasukan itulah yang mendanai hadiah DAY kamu.</p>
+        <p style="color:var(--ink-soft);font-weight:600;font-size:.9rem;margin-top:.7rem">Iklan Standar dan Iklan Premium sekarang <b>iklan asli dari Adsgram</b> — isinya promosi situs dan aplikasi lain, dan tiap tayangan yang selesai ditonton menghasilkan pemasukan asli untuk pemilik. Pemasukan aslinya terlihat di dasbor Adsgram (<b>partner.adsgram.ai</b>), bukan di Dashboard Pemilik dalam game ini — angka iklan di dashboard dalam game hanya catatan simulasi. Kalau iklan asli sedang tidak tersedia (misalnya koneksi putus), game memakai tampilan contoh lama sebagai cadangan supaya tetap bisa dimainkan. Iklan Energi masih contoh tampilan (simulasi).</p>
       </section>
 
       <!-- PUTARAN / RODA KEBERUNTUNGAN -->
@@ -808,12 +810,12 @@
           </div>
           <div class="card">
             <h3>Pemasukan Iklan</h3>
-            <p>Dari iklan yang selesai ditonton (simulasi 0,01–0,03 USD per tayang, tergantung jenis iklannya).</p>
+            <p>Hanya catatan simulasi untuk Iklan Energi dan cadangan contoh tampilan (0,01–0,03 USD per tayang). Pemasukan asli dari Iklan Standar &amp; Premium ada di dasbor Adsgram (partner.adsgram.ai), bukan di sini.</p>
             <span class="display" style="font-size:1.5rem" id="dashAdsIn">0,00 USD</span>
           </div>
           <div class="card">
             <h3>Total Pemasukan</h3>
-            <p>Toko berbayar + iklan, semuanya simulasi.</p>
+            <p>Toko berbayar + iklan — angka dalam game ini semuanya catatan simulasi; pemasukan iklan asli ada di dasbor Adsgram.</p>
             <span class="display" style="font-size:1.5rem" id="dashTotalIn">0,00 USD</span>
           </div>
           <div class="card">
@@ -856,7 +858,7 @@
     </main>
 
     <footer>
-      Dayville adalah game bangun kota terinspirasi Cryptoville dari video ArthursTech. DAY di game ini adalah poin di dalam game — bukan token kripto. Pemilik game mendanai hadiahnya sendiri secara manual dengan kurs 1 DAY = 0,0001 USD: pemain mengajukan penarikan dari halaman Tarik, pemilik meninjau lalu mengirim manual dari luar game ke alamat dompet TON pemain. Penarikan tidak otomatis dan tidak ada janji airdrop. Karena versi ini tanpa server, semua progres, antrean penarikan, dan catatan Dashboard Pemilik hanya tersimpan selama halaman ini terbuka; pemeriksaan anti-curangnya pun pemeriksaan di sisi aplikasi ditambah peninjauan manual pemilik, bukan sistem server yang tidak bisa ditembus. Pembayaran di Toko Berbayar dan iklan di Slot Iklan masih contoh tampilan (dicatat sebagai simulasi) — pembayaran asli butuh integrasi Telegram Stars / TON dan jaringan iklan beneran.
+      Dayville adalah game bangun kota terinspirasi Cryptoville dari video ArthursTech. DAY di game ini adalah poin di dalam game — bukan token kripto. Pemilik game mendanai hadiahnya sendiri secara manual dengan kurs 1 DAY = 0,0001 USD: pemain mengajukan penarikan dari halaman Tarik, pemilik meninjau lalu mengirim manual dari luar game ke alamat dompet TON pemain. Penarikan tidak otomatis dan tidak ada janji airdrop. Karena versi ini tanpa server, semua progres, antrean penarikan, dan catatan Dashboard Pemilik hanya tersimpan selama halaman ini terbuka; pemeriksaan anti-curangnya pun pemeriksaan di sisi aplikasi ditambah peninjauan manual pemilik, bukan sistem server yang tidak bisa ditembus. Pembayaran di Toko Berbayar masih contoh tampilan (dicatat sebagai simulasi) — pembayaran asli butuh integrasi Telegram Stars / TON. Iklan Standar dan Iklan Premium sudah memakai iklan asli dari jaringan Adsgram; pemasukan aslinya tercatat di dasbor Adsgram pemilik (partner.adsgram.ai), sedangkan Iklan Energi masih contoh tampilan.
     </footer>
 
     <!-- Modal Hujan Koin -->
@@ -906,7 +908,7 @@
         <div style="border:2px dashed var(--line);border-radius:14px;padding:1.4rem 1rem;text-align:center;background:var(--bg-soft)">
           <p style="margin:0;font-weight:800">Ruang iklan</p>
           <p style="margin:.4rem 0 0;font-weight:800" id="adRewardText">Hadiah: +40 DAY</p>
-          <p style="margin:.4rem 0 0">Di versi asli, ruang ini diisi iklan dari jaringan iklan dan pemilik menerima pemasukan dari tayangannya.</p>
+          <p style="margin:.4rem 0 0">Tampilan contoh ini dipakai sebagai cadangan kalau iklan asli Adsgram sedang tidak tersedia, dan untuk Iklan Energi yang memang masih simulasi.</p>
           <p style="margin:.8rem 0 0">Iklan selesai dalam <b class="timer" id="adCount">5</b> detik…</p>
         </div>
         <div class="row" style="display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap">
@@ -1957,10 +1959,13 @@
         $("wheelBtn").addEventListener("click", spinWheel);
         buildWheel();
 
-        /* ---------------- Iklan: sumber DAY utama (contoh tampilan) ---------------- */
+        /* ---------------- Iklan: sumber DAY utama ----------------
+           Standar & Premium = iklan ASLI Adsgram (platform "Dayville", PlatformID 58720).
+           Energi & Putaran Roda tetap simulasi. Kalau SDK Adsgram gagal dimuat atau
+           tidak ada iklan, alur contoh tampilan lama dipakai sebagai cadangan. */
         var AD_TYPES = {
-          std:    { title: "Iklan Standar", dur: 5,  day: 40,  energy: 0,  rev: 0.01, cd: 30,  readyKey: "adStdReadyAt",    btn: "adStdBtn",    status: "adStdStatus",    rewardEl: "adStdReward" },
-          prem:   { title: "Iklan Premium", dur: 10, day: 120, energy: 0,  rev: 0.03, cd: 120, readyKey: "adPremReadyAt",   btn: "adPremBtn",   status: "adPremStatus",   rewardEl: "adPremReward" },
+          std:    { title: "Iklan Standar", dur: 5,  day: 40,  energy: 0,  rev: 0.01, cd: 30,  readyKey: "adStdReadyAt",    btn: "adStdBtn",    status: "adStdStatus",    rewardEl: "adStdReward", blockId: "62374" },
+          prem:   { title: "Iklan Premium", dur: 10, day: 120, energy: 0,  rev: 0.03, cd: 120, readyKey: "adPremReadyAt",   btn: "adPremBtn",   status: "adPremStatus",   rewardEl: "adPremReward", blockId: "62375" },
           energy: { title: "Iklan Energi",  dur: 5,  day: 0,   energy: 50, rev: 0.01, cd: 60,  readyKey: "adEnergyReadyAt", btn: "adEnergyBtn", status: "adEnergyStatus", rewardEl: null },
           spin:   { title: "Iklan Putaran Roda", dur: 5, day: 0, energy: 0, spin: true, rev: 0.01, cd: 0, readyKey: "adReadyAt", btn: "wheelAdBtn", status: null, rewardEl: null }
         };
@@ -1993,7 +1998,46 @@
         }
         var adTimer = null;
         var pendingAd = null;
+
+        /* -------- Adsgram asli: satu AdController per blok iklan -------- */
+        var adsgramControllers = {};
+        function adsgramController(blockId) {
+          if (typeof window.Adsgram === "undefined" || !window.Adsgram || typeof window.Adsgram.init !== "function") return null;
+          if (!adsgramControllers[blockId]) {
+            try { adsgramControllers[blockId] = window.Adsgram.init({ blockId: String(blockId) }); }
+            catch (e) { return null; }
+          }
+          return adsgramControllers[blockId] || null;
+        }
+        var adShowing = false;
         function watchAd(type) {
+          if (Date.now() < state[type.readyKey]) return;
+          if (adShowing) return;
+          var ctrl = type.blockId ? adsgramController(type.blockId) : null;
+          if (!ctrl) { watchAdSim(type); return; } /* SDK tidak termuat -> cadangan simulasi */
+          adShowing = true;
+          var btn = $(type.btn);
+          if (btn) btn.disabled = true;
+          var shown;
+          try { shown = ctrl.show(); }
+          catch (e) { adShowing = false; watchAdSim(type); return; }
+          Promise.resolve(shown).then(function (result) {
+            adShowing = false;
+            if (result && result.done) {
+              grantAdReward(type, false);
+            } else {
+              toast(type.title + " ditutup sebelum selesai — hadiah tidak masuk. Tonton sampai selesai untuk dapat hadiahnya.");
+              render();
+            }
+          }, function () {
+            /* Tidak ada iklan / SDK bermasalah -> cadangan simulasi supaya game tetap bisa dimainkan */
+            adShowing = false;
+            watchAdSim(type);
+          });
+        }
+
+        /* -------- Cadangan: contoh tampilan lama (dipakai juga untuk Iklan Energi & Putaran Roda) -------- */
+        function watchAdSim(type) {
           if (Date.now() < state[type.readyKey]) return;
           pendingAd = type;
           $("adTitle").textContent = type.title + " (Contoh Tampilan)";
@@ -2025,16 +2069,16 @@
           pendingAd = null;
           $("adOverlay").classList.remove("open");
         });
-        $("adClaimBtn").addEventListener("click", function () {
-          if (!pendingAd) return;
-          var type = pendingAd;
-          pendingAd = null;
-          $("adOverlay").classList.remove("open");
+        /* Hadiah hanya dipanggil setelah iklan benar-benar selesai:
+           Adsgram result.done === true, atau tombol Klaim di contoh tampilan cadangan.
+           simulated=true hanya untuk cadangan/Energi/Putaran — pemasukan Adsgram asli
+           tercatat di dasbor Adsgram, bukan di catatan simulasi dalam game. */
+        function grantAdReward(type, simulated) {
           var rewardDay = type.day > 0 ? Math.round(type.day * adMult()) : 0;
           state[type.readyKey] = Date.now() + type.cd * 1000;
           state.adsWatchedToday++;
           state.adCombo++;
-          state.simAdsUsd += type.rev;
+          if (simulated) state.simAdsUsd += type.rev;
           state.simAdViews++;
           if (type.spin) {
             state.wheelSpins++;
@@ -2048,6 +2092,13 @@
             toast(type.title + " selesai: +" + type.energy + " Energi. Kombo iklan sekarang " + state.adCombo + " tontonan berurutan.");
           }
           render();
+        }
+        $("adClaimBtn").addEventListener("click", function () {
+          if (!pendingAd) return;
+          var type = pendingAd;
+          pendingAd = null;
+          $("adOverlay").classList.remove("open");
+          grantAdReward(type, true);
         });
 
         /* ---------------- Kilau bintang di langit kota ---------------- */
